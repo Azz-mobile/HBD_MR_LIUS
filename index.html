@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy 50th Birthday Mr. Lius Tan — Golden Premiere</title>
+  <meta name="description" content="Happy 50th Birthday Mr. Lius Tan — a Golden Premiere digital celebration. Made with respect and best wishes by Azki.">
+  <meta name="theme-color" content="#050505">
+
+  <!-- Google Fonts (optional — local serif/sans fallbacks are defined in style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <noscript>
+    <style>
+      .intro{display:none !important}
+      body.is-locked{overflow:auto !important}
+      .reveal,[data-anim],.nav{opacity:1 !important;transform:none !important;clip-path:none !important;animation:none !important}
+    </style>
+  </noscript>
+</head>
+
+<body class="is-locked">
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ========== SVG SYMBOLS (reused ornaments) ========== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="corner" viewBox="0 0 56 56">
+        <path d="M1 55V9Q1 1 9 1H55" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M10 46V16Q10 10 16 10H46" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
+        <path d="M18 18l5 5-5 5-5-5z" fill="currentColor"/>
+        <circle cx="34" cy="3.5" r="1.6" fill="currentColor"/>
+        <circle cx="3.5" cy="34" r="1.6" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ========== 3. OPENING SCREEN — THE GRAND ENTRANCE ========== -->
+  <div class="intro" id="intro" role="dialog" aria-label="Welcome to the celebration">
+    <canvas class="fx-canvas" id="introCanvas" aria-hidden="true"></canvas>
+    <div class="beam" style="--ox:50%;--w:15deg;--o:.28;--amp:3deg;--dur:11s" aria-hidden="true"></div>
+    <div class="beam" style="--ox:15%;--w:9deg;--o:.14;--amp:5deg;--dur:16s" aria-hidden="true"></div>
+    <div class="beam" style="--ox:85%;--w:9deg;--o:.14;--amp:5deg;--dur:19s" aria-hidden="true"></div>
+
+    <div class="intro-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+    <div class="intro-inner" id="introInner">
+      <div class="intro-tag" data-intro style="--d:.3s">
+        <span class="ln"></span>
+        <p class="eyebrow">A Special Celebration</p>
+        <span class="ln"></span>
+      </div>
+
+      <div class="num50 gold-text" data-intro style="--d:.6s" aria-hidden="true">50</div>
+
+      <p class="intro-title" data-intro style="--d:1.1s">Happy 50th Birthday</p>
+      <p class="intro-name gold-text" data-intro style="--d:1.4s">Mr. Lius Tan</p>
+      <p class="intro-sub" data-intro style="--d:1.7s">Five Decades of Excellence</p>
+
+      <button class="btn-gold" id="enterBtn" type="button" data-intro style="--d:2.1s">
+        <span>Enter the Celebration</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========== 10. NAVIGATION ========== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="Back to top"><span class="gold-text">50</span><i></i><small>L · T</small></a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" data-link="home" class="active">Home</a></li>
+          <li><a href="#milestone" data-link="milestone">Milestone</a></li>
+          <li><a href="#gallery" data-link="gallery">Gallery</a></li>
+          <li><a href="#message" data-link="message">Message</a></li>
+          <li><a href="#wishes" data-link="wishes">Wishes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <canvas class="fx-canvas fx-fixed" id="mainCanvas" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- ========== 4. HERO ========== -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="beam" style="--ox:50%;--w:16deg;--o:.26;--amp:3.5deg;--dur:13s"></div>
+        <div class="beam" style="--ox:12%;--w:8deg;--o:.14;--amp:6deg;--dur:17s"></div>
+        <div class="beam" style="--ox:88%;--w:8deg;--o:.14;--amp:6deg;--dur:21s"></div>
+      </div>
+      <div class="noise" aria-hidden="true"></div>
+
+      <div class="hero-ornament" aria-hidden="true">
+        <svg class="ring ring-a" viewBox="0 0 200 200" fill="none" stroke="currentColor">
+          <circle cx="100" cy="100" r="98" stroke-width=".4"/>
+          <circle cx="100" cy="100" r="90" stroke-width=".3" stroke-dasharray="1 3.2"/>
+          <circle cx="100" cy="100" r="76" stroke-width=".4"/>
+        </svg>
+        <svg class="ring ring-b" viewBox="0 0 200 200" fill="none" stroke="currentColor">
+          <rect x="34" y="34" width="132" height="132" stroke-width=".4"/>
+          <rect x="34" y="34" width="132" height="132" stroke-width=".4" transform="rotate(45 100 100)"/>
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-line hero-line--top" data-anim style="--d:0s" aria-hidden="true"><span></span><i></i><span></span></div>
+
+        <p class="eyebrow" data-anim="fade" style="--d:.5s">A Golden Premiere</p>
+
+        <div class="hero-50">
+          <span class="num50 gold-text" data-anim="scale" style="--d:.6s" aria-hidden="true">50</span>
+        </div>
+
+        <h1 class="hero-title" id="heroTitle">
+          <span class="hero-h1" data-anim="fade" style="--d:1.5s">Happy 50th Birthday</span>
+          <span class="hero-name gold-text" data-anim="cine" style="--d:1.9s">Mr. Lius Tan</span>
+        </h1>
+
+        <div class="hero-line" data-anim style="--d:2.4s" aria-hidden="true"><span></span><i></i><span></span></div>
+
+        <p class="hero-sub" data-anim="fade" style="--d:2.6s">Five Decades of Excellence</p>
+        <p class="hero-tag" data-anim="fade" style="--d:2.9s">Celebrating 50 Years of Life, Success &amp; Inspiration.</p>
+
+        <a class="scroll-cue" href="#milestone" data-anim="fade" style="--d:3.4s" aria-label="Scroll to milestone">
+          <span>Scroll</span><i></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== 5. A GOLDEN MILESTONE ========== -->
+    <section class="section milestone" id="milestone" aria-labelledby="milestoneTitle">
+      <div class="beam beam--soft" style="--ox:50%;--w:14deg;--o:.14;--amp:3deg;--dur:15s" aria-hidden="true"></div>
+      <span class="vline vline--l reveal reveal--line" aria-hidden="true"></span>
+      <span class="vline vline--r reveal reveal--line" aria-hidden="true"></span>
+
+      <div class="container milestone-grid">
+        <div class="mile-visual reveal reveal--scale" aria-hidden="true">
+          <svg class="ring ring-a mile-ring" viewBox="0 0 200 200" fill="none" stroke="currentColor">
+            <circle cx="100" cy="100" r="98" stroke-width=".4"/>
+            <circle cx="100" cy="100" r="88" stroke-width=".3" stroke-dasharray="1 3"/>
+          </svg>
+          <div class="big-50">
+            <span class="echo">50</span>
+            <span class="num gold-text">50</span>
+          </div>
+        </div>
+
+        <div class="mile-text">
+          <p class="eyebrow reveal">The Journey</p>
+          <h2 class="section-title gold-text reveal reveal--wipe" id="milestoneTitle">A Golden Milestone</h2>
+          <div class="divider divider--left reveal reveal--line" aria-hidden="true"><span></span><i></i><span></span></div>
+
+          <p class="lead reveal" style="--d:.15s">Fifty years of remarkable moments, countless achievements, and a journey filled with inspiration.</p>
+          <p class="lead reveal" style="--d:.3s">Today, we celebrate not just another year, but five decades of excellence, leadership, and unforgettable memories.</p>
+
+          <ul class="pillars reveal" style="--d:.45s">
+            <li><b>5</b><span>Decades</span></li>
+            <li><b>50</b><span>Years</span></li>
+            <li><b>∞</b><span>Memories</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. PHOTO GALLERY (10 PHOTOS) ========== -->
+    <section class="section gallery" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">The Gallery</p>
+          <h2 class="section-title gold-text reveal reveal--wipe" id="galleryTitle">Moments That Matter</h2>
+          <div class="divider reveal reveal--line" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="sub reveal" style="--d:.15s">A Collection of Timeless Memories.</p>
+        </header>
+
+        <!--
+          HOW TO REPLACE PHOTOS:
+          Put your files in  assets/images/  and name them photo1.jpg ... photo10.jpg
+          (same names → no code change needed). Missing files automatically show a gold placeholder.
+          data-ratio is only the placeholder shape; real photos use their own natural ratio (no cropping).
+        -->
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 1"><span class="frame" style="--r:3/4"><img src="assets/images/photo1.jpg" alt="Mr. Lius Tan — photo 1" loading="lazy" decoding="async" data-ratio="3/4"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 2"><span class="frame" style="--r:4/3"><img src="assets/images/photo2.jpg" alt="Mr. Lius Tan — photo 2" loading="lazy" decoding="async" data-ratio="4/3"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 3"><span class="frame" style="--r:1/1"><img src="assets/images/photo3.jpg" alt="Mr. Lius Tan — photo 3" loading="lazy" decoding="async" data-ratio="1/1"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 4"><span class="frame" style="--r:4/5"><img src="assets/images/photo4.jpg" alt="Mr. Lius Tan — photo 4" loading="lazy" decoding="async" data-ratio="4/5"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 5"><span class="frame" style="--r:3/4"><img src="assets/images/photo5.jpg" alt="Mr. Lius Tan — photo 5" loading="lazy" decoding="async" data-ratio="3/4"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 6"><span class="frame" style="--r:4/3"><img src="assets/images/photo6.jpg" alt="Mr. Lius Tan — photo 6" loading="lazy" decoding="async" data-ratio="4/3"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 7"><span class="frame" style="--r:1/1"><img src="assets/images/photo7.jpg" alt="Mr. Lius Tan — photo 7" loading="lazy" decoding="async" data-ratio="1/1"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 8"><span class="frame" style="--r:3/4"><img src="assets/images/photo8.jpg" alt="Mr. Lius Tan — photo 8" loading="lazy" decoding="async" data-ratio="3/4"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 9"><span class="frame" style="--r:4/3"><img src="assets/images/photo9.jpg" alt="Mr. Lius Tan — photo 9" loading="lazy" decoding="async" data-ratio="4/3"></span></button></figure>
+          <figure class="shot"><button class="shot-btn" type="button" aria-label="Open photo 10"><span class="frame" style="--r:4/5"><img src="assets/images/photo10.jpg" alt="Mr. Lius Tan — photo 10" loading="lazy" decoding="async" data-ratio="4/5"></span></button></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. A MESSAGE FOR YOU ========== -->
+    <section class="section message" id="message" aria-labelledby="messageTitle">
+      <canvas class="fx-canvas" id="messageCanvas" aria-hidden="true"></canvas>
+      <div class="beam beam--soft" style="--ox:50%;--w:13deg;--o:.15;--amp:3deg;--dur:17s" aria-hidden="true"></div>
+
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">A Special Message</p>
+          <h2 class="section-title gold-text reveal reveal--wipe" id="messageTitle">A Message For You</h2>
+          <div class="divider reveal reveal--line" aria-hidden="true"><span></span><i></i><span></span></div>
+        </header>
+
+        <article class="card reveal reveal--scale">
+          <svg class="corner tl" aria-hidden="true"><use href="#corner"/></svg>
+          <svg class="corner tr" aria-hidden="true"><use href="#corner"/></svg>
+          <svg class="corner bl" aria-hidden="true"><use href="#corner"/></svg>
+          <svg class="corner br" aria-hidden="true"><use href="#corner"/></svg>
+          <div class="card-glow" aria-hidden="true"></div>
+
+          <div class="card-body">
+            <div class="card-mono gold-text reveal" aria-hidden="true">50</div>
+            <h3 class="card-greet gold-text reveal" style="--d:.1s">Happy 50th Birthday, Mr. Lius Tan!</h3>
+            <div class="divider reveal reveal--line" style="--d:.2s" aria-hidden="true"><span></span><i></i><span></span></div>
+
+            <p class="reveal" style="--d:.25s">Five decades of life, wisdom, achievements, and unforgettable memories.</p>
+            <p class="reveal" style="--d:.35s">May this special milestone bring you endless happiness, good health, greater success, and countless beautiful moments.</p>
+            <p class="reveal" style="--d:.45s">May every new chapter be filled with extraordinary opportunities, meaningful experiences, and continued accomplishments.</p>
+            <p class="reveal" style="--d:.55s">Wishing you an even brighter future and many more wonderful years ahead.</p>
+
+            <p class="card-sign reveal" style="--d:.7s">
+              <span>With Best Wishes,</span>
+              <strong class="gold-text">AZKI</strong>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== 8. GOLDEN WISHES ========== -->
+    <section class="section wishes" id="wishes" aria-labelledby="wishesTitle">
+      <canvas class="fx-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+      <div class="beam" style="--ox:50%;--w:17deg;--o:.24;--amp:3deg;--dur:12s" aria-hidden="true"></div>
+      <div class="beam" style="--ox:10%;--w:8deg;--o:.12;--amp:6deg;--dur:18s" aria-hidden="true"></div>
+      <div class="beam" style="--ox:90%;--w:8deg;--o:.12;--amp:6deg;--dur:22s" aria-hidden="true"></div>
+      <div class="wm-50" aria-hidden="true">50</div>
+
+      <div class="container wishes-inner">
+        <div class="hero-line reveal reveal--line" aria-hidden="true"><span></span><i></i><span></span></div>
+        <p class="eyebrow reveal">Golden Wishes</p>
+        <h2 class="wishes-title gold-text reveal reveal--wipe" id="wishesTitle">The Best Is Yet To Come.</h2>
+        <p class="sub reveal" style="--d:.15s">Here's to 50 incredible years and many more extraordinary chapters ahead.</p>
+
+        <div class="finale reveal reveal--scale" style="--d:.2s">
+          <p class="finale-top">Happy 50th Birthday</p>
+          <p class="finale-name gold-text">Mr. Lius Tan</p>
+        </div>
+
+        <div class="divider reveal reveal--line" aria-hidden="true"><span></span><i></i><span></span></div>
+        <p class="credit reveal" style="--d:.1s">Made with Respect &amp; Best Wishes by Azki.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 9. MUSIC PLAYER ========== -->
+  <div class="player" id="player" role="group" aria-label="Music player">
+    <button class="p-btn p-play" id="pPlay" type="button" aria-label="Play music" aria-pressed="false">
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg>
+    </button>
+
+    <div class="p-info">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="p-status" id="pStatus" aria-live="polite">Paused</span>
+    </div>
+
+    <button class="p-btn p-mute" id="pMute" type="button" aria-label="Mute music" aria-pressed="false">
+      <svg class="i-vol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" stroke="none"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+      <svg class="i-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor" stroke="none"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+    </button>
+
+    <input class="p-vol" id="pVol" type="range" min="0" max="100" value="60" aria-label="Volume">
+  </div>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close viewer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+
+    <figure class="lb-stage">
+      <div class="lb-frame"><img id="lbImg" alt=""></div>
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </div>
+
+    <!-- Ubah src ke assets/HBD.mp3 dan pastikan atribut loop ada -->
+  <audio id="bgm" src="assets/HBD.mp3" loop preload="metadata"></audio>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
